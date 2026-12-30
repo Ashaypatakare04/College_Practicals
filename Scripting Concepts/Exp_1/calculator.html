@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head><title>Simple calculator</title></head>
+<body>
+<h2>Simple calculator</h2>
+<h3>Enter first number:</h3>
+<input type="number"  id ="num1" required>
+<br><br>
+<h3> Enter second number:</h3>
+<input type="number" id ="num2" required>
+<br><br>
+
+<button onclick="add()">Addition</button>
+<button onclick="sub()">Subtraction</button>
+<button onclick="multiply()">Multiply</button>
+<button onclick="divide()">Divide</button>
+
+<h3 id ="result">Result:</h3>
+
+<script>
+function add(){
+    var a=Number(document.getElementById("num1").value);
+    var b=Number(document.getElementById("num2").value);
+    var c=a+b;
+    document.getElementById("result").innerHTML="Addition= "+c;
+    }
+
+function sub(){
+    var a=Number(document.getElementById("num1").value);
+    var b=Number(document.getElementById("num2").value);
+    var c=a-b;
+    document.getElementById("result").innerHTML="Subtraction= "+c;
+    }
+
+function multiply() {
+    var a =Number(document.getElementById("num1").value);
+    var b=Number(document.getElementById("num2").value);
+    var c = a*b;
+    document.getElementById("result").innerHTML="Multiplication= "+c;
+    }
+
+function divide(){
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    var c=a/b;
+    document.getElementById("result").innerHTML="Division= "+c;
+    }
+
+</script>
+
+</body>
+</html>
